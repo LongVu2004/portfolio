@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phạm Long Vũ — Developer</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ── NAVIGATION ─────────────────────────────── -->
+    <nav>
+        <div class="nav-logo">PLV.DEV</div>
+        <div class="nav-links">
+            <a href="#about">Giới Thiệu</a>
+            <a href="#projects">Đồ Án</a>
+            <a href="#experience">Kinh Nghiệm</a>
+            <a href="#contact">Liên Hệ</a>
+        </div>
+    </nav>
+
+    <!-- ── HERO ───────────────────────────────────── -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">✦ Fullstack Developer Portfolio ✦</div>
+            <h1 class="hero-name">
+                <span class="line1">Phạm Long</span>
+                <span class="line2">Vũ</span>
+            </h1>
+            <p class="hero-title">
+                Xây dựng <span>trải nghiệm số</span> hiện đại &amp; hiệu năng cao
+            </p>
+            <div class="hero-ctas">
+                <a href="#projects" class="btn-primary">
+                    <i class="fas fa-folder-open"></i> Xem Đồ Án
+                </a>
+                <a href="#contact" id="contactBtn" class="btn-ghost">
+                    <i class="fas fa-paper-plane"></i> Liên Hệ Ngay
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── STATS ──────────────────────────────────── -->
+    <div class="section" style="padding-top:80px; padding-bottom:0">
+        <div class="stats-row reveal">
+            <div class="stat-item">
+                <span class="stat-number" data-count="4">0</span>
+                <div class="stat-label">Đồ Án Hoàn Thành</div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="8">0</span>
+                <div class="stat-label">Công Nghệ Thành Thạo</div>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" data-count="3">0</span>
+                <div class="stat-label">Năm Kinh Nghiệm</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── ABOUT ──────────────────────────────────── -->
+    <section id="about" class="section">
+        <div class="section-label">01 — Về Tôi</div>
+        <h2 class="section-title reveal">Tôi là ai?</h2>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>Xin chào! Tôi là <strong>Phạm Long Vũ</strong>, một Fullstack Developer đam mê xây dựng các ứng dụng web hiện đại và hiệu năng cao.</p>
+                <p>Tôi có kinh nghiệm làm việc với cả <strong>Frontend lẫn Backend</strong>, từ React, Material UI cho đến Spring Boot, Express.js và các hệ quản trị cơ sở dữ liệu như MySQL, MongoDB, Redis.</p>
+                <p>Mục tiêu của tôi là tạo ra những sản phẩm không chỉ hoạt động tốt mà còn mang lại <strong>trải nghiệm người dùng xuất sắc</strong>.</p>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-item">
+                    <div class="skill-icon">⚛️</div>
+                    <div class="skill-name">React.js</div>
+                    <div class="skill-level">Frontend Framework</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">☕</div>
+                    <div class="skill-name">Spring Boot</div>
+                    <div class="skill-level">Backend Java</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🟢</div>
+                    <div class="skill-name">Express.js</div>
+                    <div class="skill-level">Node.js Backend</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🐬</div>
+                    <div class="skill-name">MySQL / MongoDB</div>
+                    <div class="skill-level">Database</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🔴</div>
+                    <div class="skill-name">Redis</div>
+                    <div class="skill-level">Cache & Session</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🐳</div>
+                    <div class="skill-name">Docker</div>
+                    <div class="skill-level">DevOps</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── PROJECTS ───────────────────────────────── -->
+    <section id="projects" class="section">
+        <div class="section-label">02 — Đồ Án</div>
+        <h2 class="section-title reveal">Các Đồ Án Tiêu Biểu</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="card-glow"></div>
+                <div class="card-num">PROJECT — 01</div>
+                <h3 class="card-title">Hệ Thống Quản Lý Garage Ô Tô</h3>
+                <p class="card-desc">Hệ thống quản lý toàn diện cho garage ô tô. Kiến trúc hiện đại kết hợp Redis để tối ưu hiệu suất, Material UI cho giao diện mượt mà và Docker để triển khai dễ dàng.</p>
+                <div class="tech-tags">
+                    <span class="tag">Express.js</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Material UI</span>
+                    <span class="tag">Redis</span>
+                    <span class="tag">Docker</span>
+                </div>
+                <a href="https://github.com/DuongVo04/garage-management" target="_blank" class="card-link">
+                    <i class="fab fa-github"></i> Xem Source Code <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="card-glow"></div>
+                <div class="card-num">PROJECT — 02</div>
+                <h3 class="card-title">Hệ Thống Gọi Món Tại Bàn</h3>
+                <p class="card-desc">Giải pháp số hóa trải nghiệm nhà hàng. Backend mạnh mẽ với Spring Boot và Frontend tương tác cao với React, giúp khách hàng tự động hóa quá trình chọn món.</p>
+                <div class="tech-tags">
+                    <span class="tag">Java Spring Boot</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">React</span>
+                </div>
+                <a href="https://github.com/TruongDx2004/restaurant-ordering-system" target="_blank" class="card-link">
+                    <i class="fab fa-github"></i> Xem Source Code <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="card-glow"></div>
+                <div class="card-num">PROJECT — 03</div>
+                <h3 class="card-title">Website TienLuxury Hair Salon</h3>
+                <p class="card-desc">Nền tảng website cho salon tóc cao cấp. Quản lý thông tin dịch vụ, lịch hẹn và lưu trữ dữ liệu linh hoạt, tốc độ cao qua cơ sở dữ liệu NoSQL.</p>
+                <div class="tech-tags">
+                    <span class="tag">C# ASP.NET</span>
+                    <span class="tag">MongoDB</span>
+                </div>
+                <a href="https://github.com/LongVu2004/TienLuxury_HairSalon" target="_blank" class="card-link">
+                    <i class="fab fa-github"></i> Xem Source Code <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="project-card">
+                <div class="card-glow"></div>
+                <div class="card-num">PROJECT — 04</div>
+                <h3 class="card-title">Game Online (Mạng LAN)</h3>
+                <p class="card-desc">Ứng dụng game đa người chơi thời gian thực. Sử dụng Java Socket kết hợp Radmin VPN để thiết lập và xử lý kết nối mạng LAN ảo giữa các người chơi.</p>
+                <div class="tech-tags">
+                    <span class="tag">Java Socket</span>
+                    <span class="tag">Radmin VPN</span>
+                </div>
+                <a href="https://github.com/LongVu2004/GameLauncher" target="_blank" class="card-link">
+                    <i class="fab fa-github"></i> Xem Source Code <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── EXPERIENCE / TIMELINE ──────────────────── -->
+    <section id="experience" class="section">
+        <div class="section-label">03 — Kinh Nghiệm</div>
+        <h2 class="section-title reveal">Hành Trình Phát Triển</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2026 — HIỆN TẠI</div>
+                <div class="timeline-title">Fullstack Developer (Học Tập & Dự Án)</div>
+                <div class="timeline-desc">Xây dựng các ứng dụng fullstack hoàn chỉnh, từ thiết kế database đến triển khai với Docker. Thành thạo React, Spring Boot và Node.js.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024</div>
+                <div class="timeline-title">Backend Developer — Java & .NET</div>
+                <div class="timeline-desc">Phát triển các API RESTful với Spring Boot và ASP.NET. Tích hợp Redis cho caching và tối ưu hóa hiệu năng ứng dụng.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023</div>
+                <div class="timeline-title">Frontend Developer — React.js</div>
+                <div class="timeline-desc">Bắt đầu hành trình với React.js và UI frameworks. Xây dựng các giao diện responsive, tương tác cao với Material UI.</div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2022</div>
+                <div class="timeline-title">Bắt Đầu Lập Trình</div>
+                <div class="timeline-desc">Khởi đầu với C/C++, Java và lập trình hướng đối tượng. Tìm hiểu về cấu trúc dữ liệu, thuật toán và các nguyên lý cơ bản của software engineering.</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── CONTACT ─────────────────────────────────── -->
+    <section id="contact">
+        <div class="contact-section">
+            <div class="contact-orb"></div>
+            <div class="section-label" style="justify-content:center">04 — Liên Hệ</div>
+            <h2 class="section-title reveal" style="margin-bottom:20px">Hãy Cùng<br>Kết Nối!</h2>
+            <p class="reveal" style="color:var(--muted);font-size:1.05rem;line-height:1.7;max-width:500px;margin:0 auto">
+                Tôi luôn sẵn sàng cho những cơ hội mới và hợp tác thú vị. Hãy liên hệ với tôi!
+            </p>
+            <div class="contact-links reveal">
+                <a href="mailto:phamlongvu11379@gmail.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:2px">Email</div>
+                        phamlongvu11379@gmail.com
+                    </div>
+                </a>
+                <a href="https://www.facebook.com/long.vu2305" target="_blank" class="contact-link">
+                    <i class="fab fa-facebook"></i>
+                    <div>
+                        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:2px">Facebook</div>
+                        long.vu2305
+                    </div>
+                </a>
+                <a href="https://www.instagram.com/longzuuuuuu" target="_blank" class="contact-link">
+                    <i class="fab fa-instagram"></i>
+                    <div>
+                        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:2px">Instagram</div>
+                        @longzuuuuuu
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ──────────────────────────────────── -->
+    <footer>
+        <p>&copy; 2026 — Phạm Long Vũ &nbsp;·&nbsp; Code with ♥ and passion</p>
+    </footer>
+
+    <!-- ── MODAL ───────────────────────────────────── -->
+    <div id="contactModal" class="modal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h3 class="modal-title">✉ Thông Tin Liên Hệ</h3>
+            <div class="modal-item">
+                <div class="modal-icon"><i class="fas fa-envelope"></i></div>
+                <div class="modal-info">
+                    <div class="modal-label">Email</div>
+                    <div class="modal-val"><a href="mailto:phamlongvu11379@gmail.com">phamlongvu11379@gmail.com</a></div>
+                </div>
+            </div>
+            <div class="modal-item">
+                <div class="modal-icon"><i class="fab fa-facebook"></i></div>
+                <div class="modal-info">
+                    <div class="modal-label">Facebook</div>
+                    <div class="modal-val"><a href="https://www.facebook.com/long.vu2305" target="_blank">facebook.com/long.vu2305</a></div>
+                </div>
+            </div>
+            <div class="modal-item">
+                <div class="modal-icon"><i class="fab fa-instagram"></i></div>
+                <div class="modal-info">
+                    <div class="modal-label">Instagram</div>
+                    <div class="modal-val"><a href="https://www.instagram.com/longzuuuuuu" target="_blank">instagram.com/longzuuuuuu</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+
+</body>
+</html>
